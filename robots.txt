@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hsc870708-glitch.github.io/myBlogLinks/sitemap.xml
